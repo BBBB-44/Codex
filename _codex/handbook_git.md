@@ -249,3 +249,46 @@ Cancel last added while keeping the modification intact
 git restore --staged .
 ```
 
+
+---
+
+# Pull the latest changes from main into your current branch and resolve conflicts locally
+
+## Save Your Current Work
+
+> stash your work
+```
+git stash
+```
+
+## Pull main into Your Current Branch
+```
+git pull origin main
+```
+
+## Resolve the Merge Conflicts
+
+> Find the conflicting files.
+```
+git status
+```
+
+> Open each conflicted file in your code editor and look for the conflict markers:
+```
+<<<<<<< HEAD
+Your code on your current branch
+=======
+Incoming code from main
+>>>>>>> origin/main
+```
+
+## finalize the merge
+```
+git add .
+git commit -m "Merge main and resolve conflicts"
+```
+
+## Bring your work back:
+```
+git stash pop
+```
