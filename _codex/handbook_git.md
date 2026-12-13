@@ -281,6 +281,12 @@ Your code on your current branch
 Incoming code from main
 >>>>>>> origin/main
 ```
+or
+```
+<<<<<<< Updated upstream: Marks the start of the incoming changes (from the branch or remote repository you just pulled from). In this version, the file only imports render and redirect.
+=======: Acts as a divider separating the two conflicting versions of the code.
+>>>>>>> Stashed changes: Marks the end of your local changes that were previously saved in your Git stash. In this version, you also imported get_object_or_404, EmailMessage, and settings.
+```
 
 ## finalize the merge
 ```
