@@ -53,6 +53,14 @@ code my_little_rpg & start PokeApi\PokeApi.sln
 ```
 systeminfo
 ```
+# List gpu spec
+```
+wmic path win32_VideoController get name,adapterram,driverversion
+```
+# List both systeminfo and gpu spec
+```
+systeminfo & powershell "Get-CimInstance Win32_VideoController | Format-List Name, AdapterRAM, DriverVersion"
+```
 
 ----------------------------
 
