@@ -144,14 +144,17 @@ Push the updated main branch to the remote:
 git push origin main
 ```
 
-
-
-# Analyze
+##  Print the name of your current branch
+```
+git branch --show-current
+```
 
 ## List all branch
 ```
 git branch -a
 ```
+
+# Analyze
 
 ## List all changes
 Shows line-by-line changes in all modified files (unstaged changes).
