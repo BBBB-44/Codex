@@ -90,4 +90,5 @@ systeminfo & powershell "Get-CimInstance Win32_VideoController | Format-List Nam
    notepad++ file_name.txt
    
    
-
+# Abort a pending Windows restart
+Run dialog (faster): Press Win + R, type shutdown /a, and hit Enter.
